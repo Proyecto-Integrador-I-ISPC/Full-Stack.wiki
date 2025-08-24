@@ -113,3 +113,22 @@ Definir precios, establecer horarios de atención, activar/desactivar servicios.
 * El sitio web será público para información general, pero solo clientes registrados podrán reservar turnos.
 * Los accesos de Cliente y Administrador estarán protegidos por login con credenciales válidas.
 * La navegación puede expandirse en el futuro con nuevas secciones (ej: programas de fidelidad, pagos online).
+---
+# Roles asignados.
+
+Esta sección establece los roles de trabajo para el Proyecto Aquamovil.
+
+* -Astrid Luppi: desarrolladora frontend. 
+
+* -Abigail Picone: scrum master (documentación). 
+
+* -Irina Pirles: desarrolladora backend.
+
+* -Ariel Fernandez:desarrollador frontend. 
+
+* -Marcela Villanueva: desarrolladora backend.
+
+* -Mauricio Pucheta: desarrollador backend.
+
+
+
