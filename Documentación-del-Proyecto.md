@@ -1,4 +1,8 @@
 # 📖 Documentación del Proyecto - Aquamóvil
+* [Diagrama de Clases](https://drive.google.com/file/d/1TgSbz0cYqks8qZHBE1n1HsjhbNbYfCae/view?usp=sharing)
+* Diagrama Entidad-Relación (a agregar)
+* Modelo Relacional (a agregar)
+
 ## 📂 Estructura de Carpetas
 ### Frontend
 
@@ -114,7 +118,7 @@ Definir precios, establecer horarios de atención, activar/desactivar servicios.
 * Los accesos de Cliente y Administrador estarán protegidos por login con credenciales válidas.
 * La navegación puede expandirse en el futuro con nuevas secciones (ej: programas de fidelidad, pagos online).
 ---
-# Roles asignados.
+# 👥Roles asignados.
 
 Esta sección establece los roles de trabajo para el proyecto.
 
@@ -132,7 +136,7 @@ Esta sección establece los roles de trabajo para el proyecto.
 
 ---
 
-# **Estándares de Documentación y Modelos** 
+# 🗂️**Estándares de Documentación y Modelos** 
 
 ## **1\. Estándar IEEE 830 – Especificación de Requisitos de Software**
 
