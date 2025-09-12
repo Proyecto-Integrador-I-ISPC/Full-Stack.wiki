@@ -4,20 +4,20 @@ Bienvenido a la documentación de **AquaMóvil**. Aquí encontrarás un índice 
 
 ## 📂 Estructura del Proyecto
 - [Frontend](frontend)
-- [Backend](backend.md)
+- [Backend](backend)
 
 ## 🌐 Navegación del Sitio
-- [Menú Cliente](menu_cliente.md)
-- [Menú Administrador](menu_admin.md)
-- [Diagrama de Navegación](diagrama.md)
+- [Menú Cliente](menú cliente)
+- [Menú Administrador](menú admin)
+- [Diagrama de Navegación](diagrama de navegacion)
 
 ## 📝 Notas Generales
-- [Notas sobre accesos y seguridad](notas.md)
+- [Notas sobre accesos y seguridad](notas generales)
 
 ## 👥 Roles del Equipo
-- [Roles asignados](roles.md)
+- [Roles asignados](roles del equipo)
 
 ## 🗂️ Estándares y Modelos
-- [1. Estándar IEEE 830](ieee830.md)
-- [2. Modelo Entidad-Relación (DER)](der.md)
-- [3. Modelo Relacional](modelo_relacional.md)
+- [1. Estándar IEEE 830](ieee830)
+- [2. Modelo Entidad-Relación (DER)](der)
+- [3. Modelo Relacional](modelo relacional)
