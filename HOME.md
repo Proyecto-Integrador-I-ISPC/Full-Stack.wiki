@@ -7,17 +7,17 @@ Bienvenido a la documentación de **AquaMóvil**. Aquí encontrarás un índice 
 - [Backend](backend)
 
 ## 🌐 Navegación del Sitio
-- [Menú Cliente](menú cliente)
-- [Menú Administrador](menú admin)
-- [Diagrama de Navegación](diagrama de navegacion)
+- [Menú Cliente](menu_cliente)
+- [Menú Administrador](menu_admin)
+- [Diagrama de Navegación](diagrama_de_navegacion)
 
 ## 📝 Notas Generales
-- [Notas sobre accesos y seguridad](notas generales)
+- [Notas sobre accesos y seguridad](notas_generales)
 
 ## 👥 Roles del Equipo
-- [Roles asignados](roles del equipo)
+- [Roles asignados](roles_del_equipo)
 
 ## 🗂️ Estándares y Modelos
 - [1. Estándar IEEE 830](ieee830)
 - [2. Modelo Entidad-Relación (DER)](der)
-- [3. Modelo Relacional](modelo relacional)
+- [3. Modelo Relacional](modelo_relacional)
