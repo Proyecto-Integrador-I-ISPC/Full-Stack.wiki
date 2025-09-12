@@ -1,5 +1,5 @@
 ## 📑 Índice
-1. [Estándar IEEE 830 – Especificación de Requisitos de Software](#estándar-ieee-830--especificación-de-requisitos-de-software)
+1. [Estándar IEEE 830]()
 2. [Modelo Entidad-Relación (DER)](#modelo-entidad–relación-der)
 3. [Modelo Relacional](#modelo-entidad–relación-der)
 
