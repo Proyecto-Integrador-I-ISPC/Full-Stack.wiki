@@ -1,4 +1,4 @@
-### Índice
+## 📑 Índice
 1. [Menú Principal (vista cliente)](#menú-principal-vista-cliente)
 2. [Menú Interno (vista administrador)](#menú-interno-vista-administrador)
 3. [Diagrama de Navegación](#diagrama-de-navegación)
