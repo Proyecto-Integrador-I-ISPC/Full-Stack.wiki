@@ -1,4 +1,4 @@
-# 👥Roles asignados.
+# 👥Roles asignados
 
 Esta sección establece los roles de trabajo para el proyecto.
 
