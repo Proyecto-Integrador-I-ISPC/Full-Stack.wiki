@@ -52,7 +52,7 @@ Definir precios, establecer horarios de atención, activar/desactivar servicios.
 
 ---
 
-## 📊 Diagrama de Navegación:
+## 📊 Diagrama de Navegación
 
   C [Cliente - Inicio] --> B [Servicios]
   C --> C [Precios]
