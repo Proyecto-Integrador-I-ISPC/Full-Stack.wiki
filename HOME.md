@@ -7,7 +7,7 @@ Bienvenido a la documentación de **AquaMóvil**. Aquí encontrarás un índice 
 - [Backend](backend)
 
 ## 🌐 Navegación del Sitio
-- [Menú Cliente](menu_cliente)
+- [Menú Cliente](#-menú-cliente)
 - [Menú Administrador](menu_admin)
 - [Diagrama de Navegación](diagrama_de_navegacion)
 
