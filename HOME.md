@@ -3,7 +3,7 @@
 Bienvenido a la documentación de **AquaMóvil**. Aquí encontrarás un índice con todas las secciones del proyecto.
 
 ## 📂 Estructura del Proyecto
-- [Frontend](frontend.md)
+- [Frontend](frontend)
 - [Backend](backend.md)
 
 ## 🌐 Navegación del Sitio
