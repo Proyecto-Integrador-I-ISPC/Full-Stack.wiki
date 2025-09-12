@@ -1,8 +1,8 @@
 ## 📑 Índice
-1. [Menú Principal (vista cliente)](#menú-principal-vista-cliente)
-2. [Menú Interno (vista administrador)](#menú-interno-vista-administrador)
-3. [Diagrama de Navegación](#diagrama-de-navegación)
-4. [Notas](#notas)
+1. [Menú Principal (vista cliente)](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Navegaci%C3%B3n-del-Sitio#-men%C3%BA-principal-vista-cliente)
+2. [Menú Interno (vista administrador)](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Navegaci%C3%B3n-del-Sitio#men%C3%BA-interno-vista-administrador)
+3. [Diagrama de Navegación](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Navegaci%C3%B3n-del-Sitio#-diagrama-de-navegaci%C3%B3n)
+4. [Notas](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Navegaci%C3%B3n-del-Sitio#-notas)
 ---
 
 ## 🌐 Menú Principal (vista cliente)
