@@ -42,10 +42,8 @@ Dentro de esta carpeta se desarrollará el Backend en Python que dará soporte a
 
 Dentro de esta carpeta se importaran los scripts .sql para la base de datos.
 
-### General
-- `aquamovilbd_rol.sql` 
-- `aquamovilbd_routines.sql` 
-- `aquamovilbd_usuarios.sql` 
+- `script-bd-12-09-25.sql` 
+ 
 ---
 # 📂 Docs
 
