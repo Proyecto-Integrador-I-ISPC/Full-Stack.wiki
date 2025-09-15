@@ -33,7 +33,7 @@
 | Irina      |  |  |  |
 | Marcela    |Creación de navbar e importación de Bootstrap|Mejorar estructura HTML inicial|No|  
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     | Planeé contenido de homepage | Estudié la conexión a la base de datos  |No|
 
 ---
 
@@ -45,7 +45,7 @@
 | Irina      |  |  |  |
 | Marcela    |Mejoré estructura HTML inicial|Creación entorno virtual, descarga de librerías necesarias|Impedimentos con actualización de cambios en Git-|
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     | Planeé contenido de homepage y estudié BD | Comencé a trabajar e investigué recursos html y CSS| No |
 
 ---
 
@@ -57,7 +57,8 @@
 | Irina      |  |  |  |
 | Marcela    |— | — | No |
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     |Trabajé en html | Comencé a trabajar en el backend y busqué imágenes| No |
+ |  |  |
 
 ---
 
@@ -69,7 +70,7 @@
 | Irina      |  |  |  |
 | Marcela    | |Ver videos Boostrap|No|
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     |Creación de homepage y assets, estructura inicial backend | Revisar conexión con BD | No |
 
 ---
 
@@ -81,7 +82,9 @@
 | Irina      |  |  |  |
 | Marcela    | —| — |No|
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     |Conexión inicial a la base de datos | Probar inserción simple | No |
+
+ |  |  |
 
 ---
 
@@ -93,7 +96,8 @@
 | Irina      |  |  |  |
 | Marcela    |— |Estudio y repaso código para hacer login.py|  |
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     |  | Terminé mi tarea html y actualicé rama. | No |
+ |  |
 
 ---
 
@@ -105,7 +109,8 @@
 | Irina      |  |  |  |
 | Marcela    |Creó clase login con método autenticar|Probar login con usuarios en BD |No|
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     |  |  Banco de imágenes en mi pc para probable utilización en el proyecto| No |
+ |  |
 
 ---
 
@@ -117,6 +122,7 @@
 | Irina      |  |  |  |
 | Marcela    |  |Reunión para establecer cómo se harían los menú y cuáles  |No|
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     |  |Revisión de tareas pendientes junto con mis compañeros | No |
+  |  |
 
 ---
