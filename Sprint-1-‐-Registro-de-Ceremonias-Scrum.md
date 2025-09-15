@@ -18,7 +18,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    | Revisión inicial del repositorio y organización básica de carpetas | Seguir organizando issues y planificar estructura | No |
 | Ariel      | — | Repasar estructura de Base de Datos | No |
-| Irina      | — | — | — |
+| Irina      | — | Ver recursos de Bootstrap para galería  | No |
 | Marcela    | — | Lectura de consignas y repaso de HTML básico | No |  
 | Mauricio   | — | Ver tutoriales de CSS responsive | No |
 | Astrid     | — | Lectura de consignas, plan de acción | Planear contenido de homepage  |No |
@@ -30,7 +30,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    | Apoyo general en estructura del repositorio | Preparar merge inicial de frontend | No |
 | Ariel      | — | Revisar contacto.html | No |
-| Irina      | — | — | — |
+| Irina      | — | Ver ejemplos para servicios.html | No |
 | Marcela    | — | Creación de navbar e importación de Bootstrap / Mejorar estructura HTML inicial | No |  
 | Mauricio   | — | Planeé estilos iniciales | No |
 | Astrid     | — | Planeé contenido de homepage | Estudié la conexión a la base de datos |No|
@@ -42,7 +42,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    | Actualización de README.md con instrucciones técnicas | Revisión de estructura de carpetas | No |
 | Ariel      | — | — | No|
-| Irina      | — | — | — |
+| Irina      | — | Buscar imagenes para servicios.html | No |
 | Marcela    | — | Mejoré estructura HTML inicial / creación entorno virtual, descarga de librerías necesarias / impedimentos con actualización de cambios en Git | No |
 | Mauricio   | — | Estudié buenas prácticas sobre CSS / implementación de entorno virtual / estudié sobre Git Bash | No |
 | Astrid     | — | Planeé contenido de homepage y estudié BD / comencé a trabajar e investigué recursos HTML y CSS| No |
@@ -54,7 +54,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    | Revisión de cambios y organización | Preparar integración con develop | No| 
 | Ariel      | — | Agrego formulario de contacto y ajusto idioma a español en contacto.html | No |
-| Irina      | — | — | — |
+| Irina      | — | Comienzo a desarrollar una parte de servicios.html | No |
 | Marcela    | — | — | No |
 | Mauricio   | — | Me puse a trabajar en diseños iniciales alineados al branding de Aquamovil | No |
 | Astrid     | — | Trabajé en HTML / comencé a trabajar en el Backend y busqué imágenes | No |
@@ -66,7 +66,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    | Creación de estructura inicial en backend | Coordinar merges de frontend | No |
 | Ariel      | — | — | No |
-| Irina      | — | — | — |
+| Irina      | Creó servicios.html con galería Bootstrap | Mejorar textos de servicios | No | 
 | Marcela    | — | Ver videos Boostrap | No |
 | Mauricio   | — | Creación de archivo styles.css y aplicación de estilos básicos / ajustar estilos generales | No |
 | Astrid     | — | Creación de homepage y assets, estructura inicial Backend / revisar conexión con BD | No |
@@ -78,7 +78,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |Coordinación de merge requests | Seguir revisando estructura develop | No |
 | Ariel      | — | Creación de Base de datos Aquamovil y tablas de usuarios y roles | No |
-| Irina      | — | — | — |
+| Irina      | — | Se investiga el uso del INSERT en python | No |
 | Marcela    | — | — | No |
 | Mauricio   | — | Estudio acerca de Flexbox y Grid | No |
 | Astrid     | — | Conexión inicial a la base de datos | Probar inserción simple | No |
@@ -91,7 +91,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    | Revisión de frontend y unificación de carpetas img/assets | Seguir corrigiendo detalles visuales | No |
 | Ariel      | — | — | No |
-| Irina      | — | — | — |
+| Irina      | Agrego archivo registrarse.py | Probar guardado en BD | No |
 | Marcela    | — | Estudio y repaso código para hacer login.py | No |
 | Mauricio   | — | Agregué estilos CSS responsivos para branding Aquamovil / seguir mejorando archivo style.css | No |
 | Astrid     | — | Terminé mi tarea HTML y actualicé rama | No |
@@ -103,7 +103,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    | Solucioné conflictos de merge, revisé frontend | Coordinar revisión general | No |
 | Ariel      | — | Remplazó scripts separados por script consolidado script-bd-12-09-25.sql | No |
-| Irina      | — | — | — |
+| Irina      | — | — | No |
 | Marcela    | — | Creó clase login con método autenticar / probar login con usuarios en BD | No |
 | Mauricio   | — | Corrección de estructura HTML y uso de Boostrap / testing en navegador | No |
 | Astrid     | — |  Banco de imágenes en mi pc para probable utilización en el proyecto | No |
@@ -115,7 +115,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |Ajusté nombres de archivos | Mejorar archivo de registro y legibilidad de código. Reunión para establecer cómo se harían los menús y cuáles. Crear menú para usuarios y admin, revisar back y merges, reorganizar archivos.| No |
 | Ariel      | — | — | No |
-| Irina      | — | — | — |
+| Irina      | —  | — | No |
 | Marcela    | — | Reunión para establecer cómo se harían los menú y cuáles | No |
 | Mauricio   | — | Agrego .gitignore e instalaciones necesarias | No |
 | Astrid     | — | Revisión de tareas pendientes junto con mis compañeros | No |
