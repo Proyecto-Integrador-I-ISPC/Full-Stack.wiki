@@ -21,7 +21,7 @@
 | Irina      |  |  |  |
 | Marcela    |—|Lectura de consignas y repaso de HTML básico|No|  
 | Mauricio   |  |  |  |
-| Astrid     |  |  |  |
+| Astrid     |  Lectura de consignas, plan de acción | Planear contenido de homepage  |No |
 
 ---
 
