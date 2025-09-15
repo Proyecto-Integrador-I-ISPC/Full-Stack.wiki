@@ -6,7 +6,7 @@ Este apartado documenta las historias de usuario implementadas hasta la entrega 
 
 **Última actualización:** 15/09/2025  
 
-## 🧵 Historias cubiertas en esta entrega
+## Historias cubiertas en esta entrega
 
 - **HU-01** – Conexión a la base de datos  
 - **HU-02** – Gestión CRUD de usuarios y roles  
