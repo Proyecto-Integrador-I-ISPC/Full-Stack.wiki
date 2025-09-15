@@ -5,8 +5,8 @@ Bienvenido a la documentación de **AquaMóvil**. Aquí encontrarás un índice 
 ## 📖 Documentación
 
 * **[Diagrama de Clases](https://drive.google.com/file/d/1ddYKtSA_nJyO5zlAkif1asCUtk_yKo1T/view?usp=sharing)**
-* **[Diagrama Entidad-Relación](https://drive.google.com/file/d/1uhTKJdX6foJsVKEr3Fgz8oz3SKEPF667/view?usp=sharing)
-* **[Modelo Relacional](https://drive.google.com/file/d/1lKTYh5jzpYN2EZ1oQhkyanNTenwY96nE/view?usp=sharing)
+* **[Diagrama Entidad-Relación](https://drive.google.com/file/d/1uhTKJdX6foJsVKEr3Fgz8oz3SKEPF667/view?usp=sharing)**
+* **[Modelo Relacional](https://drive.google.com/file/d/1lKTYh5jzpYN2EZ1oQhkyanNTenwY96nE/view?usp=sharing)**
 * Documento IEEE 830 (a agregar)
 
 ## 📑 Índice
