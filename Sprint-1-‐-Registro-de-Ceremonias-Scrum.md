@@ -91,7 +91,7 @@
 |------------|-----------------|----------------|---------------------------|
 | Abigail    | Revisión de frontend y unificación de carpetas img/assets | Seguir corrigiendo detalles visuales | No |
 | Ariel      | — | — | No |
-| Irina      | Agrego archivo registrarse.py | Probar guardado en BD | No |
+| Irina      | Agrego archivo registro.py | Probar guardado en BD | No |
 | Marcela    | — | Estudio y repaso código para hacer login.py | No |
 | Mauricio   | — | Agregué estilos CSS responsivos para branding Aquamovil / seguir mejorando archivo style.css | No |
 | Astrid     | — | Terminé mi tarea HTML y actualicé rama | No |
