@@ -19,7 +19,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    |—|Lectura de consignas y repaso de HTML básico|No|  
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
@@ -31,7 +31,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    |Creación de navbar e importación de Bootstrap|Mejorar estructura HTML inicial|No|  
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
@@ -43,7 +43,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    |Mejoré estructura HTML inicial|Creación entorno virtual, descarga de librerías necesarias|Impedimentos con actualización de cambios en Git-|
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
@@ -55,7 +55,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    |— | — | No |
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
@@ -67,7 +67,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    | |Ver videos Boostrap|No|
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
@@ -79,7 +79,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    | —| — |No|
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
@@ -91,7 +91,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    |— |Estudio y repaso código para hacer login.py|  |
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
@@ -103,7 +103,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    |Creó clase login con método autenticar|Probar login con usuarios en BD |No|
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
@@ -115,7 +115,7 @@
 | Abigail    |  |  |  |
 | Ariel      |  |  |  |
 | Irina      |  |  |  |
-| Marcela    |  |  |  |
+| Marcela    |  |Reunión para establecer cómo se harían los menú y cuáles  |No|
 | Mauricio   |  |  |  |
 | Astrid     |  |  |  |
 
