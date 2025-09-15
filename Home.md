@@ -2,12 +2,12 @@
 
 Bienvenido a la documentación de **AquaMóvil**. Aquí encontrarás un índice con todas las secciones del proyecto.
 
-## 📖 Documentación
+## 📖 Documentación (en constante actualización)
 
 * **[Diagrama de Clases](https://drive.google.com/file/d/1ddYKtSA_nJyO5zlAkif1asCUtk_yKo1T/view?usp=sharing)**
 * **[Diagrama Entidad-Relación](https://drive.google.com/file/d/1uhTKJdX6foJsVKEr3Fgz8oz3SKEPF667/view?usp=sharing)**
 * **[Modelo Relacional](https://drive.google.com/file/d/1lKTYh5jzpYN2EZ1oQhkyanNTenwY96nE/view?usp=sharing)**
-* Documento IEEE 830 (a agregar)
+* **[Documento IEEE 830] **(https://docs.google.com/document/d/1J-nDYUNxK3hYRWdTx5y5gou-lHWX1Zhyhs79AY83jnw/edit?usp=sharing)**
 
 ## 📑 Índice
 1. **[Estructura del Proyecto](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Estructura-del-Proyecto)**
