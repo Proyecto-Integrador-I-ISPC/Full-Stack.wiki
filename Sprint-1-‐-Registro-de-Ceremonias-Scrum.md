@@ -17,7 +17,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |—|Repasar estructura de Base de Datos|No|
 | Irina      |  |  |  |
 | Marcela    |—|Lectura de consignas y repaso de HTML básico|No|  
 | Mauricio   |  |  |  |
@@ -29,7 +29,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |—|Revisar contacto.html|No |
 | Irina      |  |  |  |
 | Marcela    |Creación de navbar e importación de Bootstrap|Mejorar estructura HTML inicial|No|  
 | Mauricio   |  |  |  |
@@ -41,7 +41,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |— |—|No|
 | Irina      |  |  |  |
 | Marcela    |Mejoré estructura HTML inicial|Creación entorno virtual, descarga de librerías necesarias|Impedimentos con actualización de cambios en Git-|
 | Mauricio   |  |  |  |
@@ -53,7 +53,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |—|Agrego formulario de contacto y ajusto idioma a español en contacto.html|No|
 | Irina      |  |  |  |
 | Marcela    |— | — | No |
 | Mauricio   |  |  |  |
@@ -65,7 +65,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |—|— |No|
 | Irina      |  |  |  |
 | Marcela    | |Ver videos Boostrap|No|
 | Mauricio   |  |  |  |
@@ -77,7 +77,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |—|Creacion de Base de datos Aquamovil y tablas de usuarios y roles|No|
 | Irina      |  |  |  |
 | Marcela    | —| — |No|
 | Mauricio   |  |  |  |
@@ -89,7 +89,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |—|—|No|
 | Irina      |  |  |  |
 | Marcela    |— |Estudio y repaso código para hacer login.py|  |
 | Mauricio   |  |  |  |
@@ -101,7 +101,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |—|Remplazó scripts separados por scrip consolidado script-bd-12-09-25.sql|No|
 | Irina      |  |  |  |
 | Marcela    |Creó clase login con método autenticar|Probar login con usuarios en BD |No|
 | Mauricio   |  |  |  |
@@ -113,7 +113,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
 | Abigail    |  |  |  |
-| Ariel      |  |  |  |
+| Ariel      |—|—|No|
 | Irina      |  |  |  |
 | Marcela    |  |Reunión para establecer cómo se harían los menú y cuáles  |No|
 | Mauricio   |  |  |  |
