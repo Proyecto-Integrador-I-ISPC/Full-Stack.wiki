@@ -80,7 +80,7 @@
 | Ariel      | — | Creación de Base de datos Aquamovil y tablas de usuarios y roles | No |
 | Irina      | — | — | — |
 | Marcela    | — | — | No |
-| Mauricio   | — | — | No |
+| Mauricio   | — | Estudio acerca de Flexbox y Grid | No |
 | Astrid     | — | Conexión inicial a la base de datos | Probar inserción simple | No |
 
 
