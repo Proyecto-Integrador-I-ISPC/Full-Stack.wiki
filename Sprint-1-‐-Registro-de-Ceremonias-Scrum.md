@@ -16,7 +16,7 @@
 ## Miércoles 3 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    | Revisión inicial del repositorio y organización básica de carpetas | Seguir organizando issues y planificar estructura | No |
 | Ariel      | — | Repasar estructura de Base de Datos | No |
 | Irina      | — | — | — |
 | Marcela    | — | Lectura de consignas y repaso de HTML básico | No |  
@@ -28,7 +28,7 @@
 ## Viernes 5 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    | Apoyo general en estructura del repositorio | Preparar merge inicial de frontend | No |
 | Ariel      | — | Revisar contacto.html | No |
 | Irina      | — | — | — |
 | Marcela    | — | Creación de navbar e importación de Bootstrap / Mejorar estructura HTML inicial | No |  
@@ -40,7 +40,7 @@
 ## Domingo 7 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    | Actualización de README.md con instrucciones técnicas | Revisión de estructura de carpetas | No |
 | Ariel      | — | — | No|
 | Irina      | — | — | — |
 | Marcela    | — | Mejoré estructura HTML inicial / creación entorno virtual, descarga de librerías necesarias / impedimentos con actualización de cambios en Git | No |
@@ -52,7 +52,7 @@
 ## Lunes 8 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    | Revisión de cambios y organización | Preparar integración con develop | No| 
 | Ariel      | — | Agrego formulario de contacto y ajusto idioma a español en contacto.html | No |
 | Irina      | — | — | — |
 | Marcela    | — | — | No |
@@ -64,7 +64,7 @@
 ## Martes 9 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    | Creación de estructura inicial en backend | Coordinar merges de frontend | No |
 | Ariel      | — | — | No |
 | Irina      | — | — | — |
 | Marcela    | — | Ver videos Boostrap | No |
@@ -76,7 +76,7 @@
 ## Miércoles 10 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    |Coordinación de merge requests | Seguir revisando estructura develop | No |
 | Ariel      | — | Creación de Base de datos Aquamovil y tablas de usuarios y roles | No |
 | Irina      | — | — | — |
 | Marcela    | — | — | No |
@@ -89,7 +89,7 @@
 ## Jueves 11 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    | Revisión de frontend y unificación de carpetas img/assets | Seguir corrigiendo detalles visuales | No |
 | Ariel      | — | — | No |
 | Irina      | — | — | — |
 | Marcela    | — | Estudio y repaso código para hacer login.py | No |
@@ -101,7 +101,7 @@
 ## Viernes 12 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    | Solucioné conflictos de merge, revisé frontend | Coordinar revisión general | No |
 | Ariel      | — | Remplazó scripts separados por script consolidado script-bd-12-09-25.sql | No |
 | Irina      | — | — | — |
 | Marcela    | — | Creó clase login con método autenticar / probar login con usuarios en BD | No |
@@ -113,7 +113,7 @@
 ## Sábado 13 de septiembre
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |------------|-----------------|----------------|---------------------------|
-| Abigail    | — | — | — |
+| Abigail    |Ajusté nombres de archivos | Mejorar archivo de registro y legibilidad de código. Reunión para establecer cómo se harían los menús y cuáles. Crear menú para usuarios y admin, revisar back y merges, reorganizar archivos.| No |
 | Ariel      | — | — | No |
 | Irina      | — | — | — |
 | Marcela    | — | Reunión para establecer cómo se harían los menú y cuáles | No |
