@@ -122,6 +122,15 @@
 
 ---
 
+# Sprint Review
+
+En este sprint logramos avanzar en la organización y desarrollo del proyecto. Trabajamos de manera colaborativa en diferentes ramas de Git, realizando merges sin conflictos y asegurando que todos pudiéramos practicar tanto en front como en back, lo que fortaleció nuestros conocimientos.
+
+Se avanzó en la estructura del backend, conexión a la base de datos, y con funcionalidades como login y registro. Comenzamos con la creación de nuestra página web utilizando HTML, agregamos algunos elementos de Bootstrap y aplicamos estilos con CSS.  La coordinación y comunicación entre los miembros del equipo fue fluida, utilizamos WhatsApp para resolver dudas rápidamente, aunque se identificó la necesidad de optimizar la dinámica de las dailies.
+
+En conclusión, el equipo cumplió los objetivos del sprint y consolidó prácticas colaborativas y organizativas que nos permitirán seguir trabajando de manera eficiente en los próximos sprints.
+
+---
 
 # Sprint Retrospective:   
 
