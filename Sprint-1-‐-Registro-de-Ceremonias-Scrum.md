@@ -123,7 +123,7 @@
 ---
 
 
-# Sprint Review:   
+# Sprint Retrospective:   
 
 En este sprint aprendimos a trabajar en diferentes ramas y a traer los cambios a tiempo, lo que nos ayudó a evitar conflictos y avanzar más organizados. La Scrum Master repartió las tareas de manera equitativa y eso nos permitió a todos practicar un poco de back y de front, afianzando conocimientos.
 
