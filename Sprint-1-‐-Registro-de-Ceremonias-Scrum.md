@@ -121,3 +121,15 @@
 | Astrid     | — | Revisión de tareas pendientes junto con mis compañeros | No |
 
 ---
+
+
+# Sprint Review:   
+
+En este sprint aprendimos a trabajar en diferentes ramas y a traer los cambios a tiempo, lo que nos ayudó a evitar conflictos y avanzar más organizados. La Scrum Master repartió las tareas de manera equitativa y eso nos permitió a todos practicar un poco de back y de front, afianzando conocimientos.
+
+También mejoramos mucho la comunicación al momento de subir los archivos, entendiendo que el trabajo de uno dependía del otro. Usar WhatsApp nos resultó más ágil para resolver dudas y mantenernos en contacto.
+
+Para el próximo Sprint, tenemos que mejorar la dinámica de las dailys. La comunicación es el área donde tenemos que seguir poniendo foco para optimizar cada vez más nuestra manera de trabajar juntos.
+
+Estamos muy conformes con cómo venimos funcionando como equipo, mas allá de los aspectos que debemos mejorar.  
+
