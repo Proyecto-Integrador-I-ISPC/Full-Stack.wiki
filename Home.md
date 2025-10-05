@@ -15,4 +15,7 @@ Bienvenido a la documentación de **AquaMóvil**. Aquí encontrarás un índice 
 3. **[Historias de Usuarios y Criterios de Aceptación](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Historias-de-Usuario-y-Criterios-de-Aceptaci%C3%B3n-%E2%80%93-AquaMovil)**
 4. **[Navegación del Sitio - Menú Cliente, Menú Administrador y Diagrama de Navegación](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Navegaci%C3%B3n-del-Sitio)**
 5. **[Roles del Equipo](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Roles-del-Equipo)**
-6. **[Registro de Ceremonias Scrum - Sprint 1](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Sprint-1-%E2%80%90-Registro-de-Ceremonias-Scrum)**
+6. **[Sprint 0 - Registro de Ceremonias Scrum](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Sprint-0-%E2%80%90-Registro-de-Ceremonias-Scrum)
+6. **[Sprint 1 - Registro de Ceremonias Scrum](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Sprint-1-%E2%80%90-Registro-de-Ceremonias-Scrum)**
+7. **[Sprint 2 - Registro de Ceremonias Scrum](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Sprint-2-%E2%80%90-Registro-de-Ceremonias-Scrum)**
+8. **[Sprint Planning](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Sprint-Planning)**
