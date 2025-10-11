@@ -1,7 +1,7 @@
 # **Sprint Planning**
 
 **Fecha de inicio:** 14 de agosto de 2025  
-**Fecha de cierre:** 24 de agosto de 2025  
+**Fecha de cierre:** 13 de octubre de 2025  
 
 La planificación de sprints del proyecto **AquaMóvil** se diseñó siguiendo la metodología ágil **Scrum**, dividiendo el desarrollo en tres iteraciones principales (Sprint 0, Sprint 1 y Sprint 2). Cada sprint tuvo un objetivo claro, tareas delimitadas, responsables asignados y fechas de inicio y cierre previamente definidas.
 
