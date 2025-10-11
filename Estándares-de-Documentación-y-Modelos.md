@@ -2,7 +2,7 @@ Este documento describe la estructura del documento IEE 830, además de la estru
 
 ## 📑 Índice
 1. [Estándar IEEE 830](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Est%C3%A1ndares-de-Documentaci%C3%B3n-y-Modelos#%EF%B8%8Fest%C3%A1ndar-ieee-830--especificaci%C3%B3n-de-requisitos-de-software)
-2. [Diagrama de Clases (UML)]()
+2. [Diagrama de Clases (UML)](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Est%C3%A1ndares-de-Documentaci%C3%B3n-y-Modelos#%EF%B8%8Fdiagrama-de-clases-uml)
 3. [Diagrama Entidad-Relación (DER)](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Est%C3%A1ndares-de-Documentaci%C3%B3n-y-Modelos#%EF%B8%8Fmodelo-entidadrelaci%C3%B3n-der)
 4. [Modelo Relacional](https://github.com/Proyecto-Integrador-I-ISPC/Full-Stack/wiki/Est%C3%A1ndares-de-Documentaci%C3%B3n-y-Modelos#%EF%B8%8Fmodelo-relacional)
 
