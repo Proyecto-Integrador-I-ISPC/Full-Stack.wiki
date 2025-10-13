@@ -11,75 +11,108 @@
 
 ---
 
-## Miércoles 8 de octubre
+### Lunes 6 de octubre
+
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
-|------------|-----------------|----------------|---------------------------|
-| Abigail    |  | Coordinar actividades y revisar estructura general del proyecto |  |
-| Marcela    |  |  |  |
-| Astrid     |  |  |  |
-| Irina      |  |  |  |
-| Ariel      |  |  |  |
-| Mauricio   |  |  |  |
+|------------|------------------|----------------|----------------------------|
+| Marcela | — | Comenzar quienes_somos.html y diseñar estructura de registro.html | No |
+| Irina | — | Maquetar login.html y definir estructura de validaciones JS | No |
+| Astrid | — | Revisar servicios.html y planificar mejoras visuales | No |
+| Mauricio | — | Revisar estructura de BD y usuarios, planificar JOIN y CRUD | No |
+| Ariel | — | Definir estructura de contacto.html e investigar envío por SMTP | No |
+| Abigail | — | Revisar estructura HTML/CSS y planificar validaciones y documentación | No |
 
 ---
 
-## Jueves 9 de octubre
+### Martes 7 de octubre
+
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
-|------------|-----------------|----------------|---------------------------|
-| Abigail    |  | Revisión de merges y supervisión general |  |
-| Marcela    |  |  |  |
-| Astrid     | Agregó descripciones a servicios, favicon y enlaces | Continuar con mejoras visuales |  |
-| Irina      | Implementó login con validaciones JS | Ajustes de seguridad y credenciales |  |
-| Ariel      | Implementó envío vía FormSubmit en contacto.html | Ajustes finales de contacto |  |
-| Mauricio   | Revisó y documentó scripts de BD |  |  |
+|------------|------------------|----------------|----------------------------|
+| Marcela | Comenzó quienes_somos.html y registro.html | Agregar validaciones JS y diseñar tabla servicios | No |
+| Irina | Maquetó login.html | Implementar validaciones JS y unificar estilos | No |
+| Astrid | Planificó mejoras visuales | Comenzar hover y botones | No |
+| Mauricio | Planificó JOIN y CRUD | Implementar JOIN en listar_usuarios() y CRUD básico | No |
+| Ariel | Investigó envío por SMTP | Implementar funcionalidad en contacto.html | No |
+| Abigail | Planificó documentación | Validar con W3C y ejecutar Lighthouse | No |
 
 ---
 
-## Viernes 10 de octubre
+### Miércoles 8 de octubre
+
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
-|------------|-----------------|----------------|---------------------------|
-| Abigail    |  | Supervisar revisiones de frontend y backend |  |
-| Marcela    |  | Desarrollo de la sección "Quiénes somos" |  |
-| Astrid     | Mejoras visuales UI | Ajustar estilos de botones y hover |  |
-| Irina      | Ajustes en login y formularios | Validar formularios de registro |  |
-| Ariel      | Ajustes en contacto.html | Verificar envío y compatibilidad |  |
-| Mauricio   | Preparación de entorno de pruebas | Revisar despliegue de nuevas funcionalidades |  |
+|------------|------------------|----------------|----------------------------|
+| Marcela | Agregó validaciones JS y diseñó tabla servicios | Agregar FK entre usuario y rol, verificar relaciones | No |
+| Irina | Implementó validaciones JS y unificó estilos | Testear formularios | No |
+| Astrid | Comenzó mejoras visuales | Probar favicon y links, preparar hosting | No |
+| Mauricio | Implementó JOIN y CRUD básico | Probar editar, eliminar y cambiar rol | No |
+| Ariel | Implementó envío por SMTP | Validar contacto.html con JS y corregir historias de usuario | No |
+| Abigail | Validó con W3C y ejecutó Lighthouse | Comprobar rutas e imágenes, tomar capturas | No |
 
 ---
 
-## Sábado 11 de octubre
+### Jueves 9 de octubre
+
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
-|------------|-----------------|----------------|---------------------------|
-| Abigail    |  | Revisar frontend y backend |  |
-| Marcela    | Resolvió conflictos entre formularios y validaciones |  |  |
-| Astrid     | Finalizó UI de botones y espaciado |  |  |
-| Irina      | Ajustes de login y validaciones |  |  |
-| Ariel      | Preparó pruebas de contacto |  |  |
-| Mauricio   | Revisó despliegue de funcionalidades |  |  |
+|------------|------------------|----------------|----------------------------|
+| Marcela | Verificó relaciones y FK | Exportar script SQL final y crear función Python para listar servicios | No |
+| Irina | Testeó formularios | Validar visualmente login, registro y contacto | No |
+| Astrid | Probó favicon y hosting | Subir frontend a GitHub Pages y netlify, también ocultar contraseñas | No |
+| Mauricio | Probó CRUD completo | Actualizar DER, modelo relacional y diagramas | No |
+| Ariel | Validó contacto.html con JS | Finalizar historias de usuario e integrar contacto con JS | No |
+| Abigail | Capturó validaciones | Comenzar README y organizar documentación | No |
 
 ---
 
-## Domingo 12 de octubre
+### Viernes 10 de octubre
+
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
-|------------|-----------------|----------------|---------------------------|
-| Abigail    |  | Corregir orden de etiquetas y validaciones de formularios, eliminar comentarios innecesarios, ajustar cierre de etiquetas y eliminar <center> obsoleta |  |
-| Marcela    |  |  |  |
-| Astrid     |  |  |  |
-| Irina      |  |  |  |
-| Ariel      |  |  |  |
-| Mauricio   |  |  |  |
+|------------|------------------|----------------|----------------------------|
+| Marcela | Exportó script SQL y creó función Python | Consolidar quienes_somos.html, registro.html, tabla servicios y relaciones | No |
+| Irina | Validó login y unificó estilos | — | No, ya completó sus tareas |
+| Astrid | Subió frontend y mejoró estilos | Pruebas visuales finales | Sí, depende de contacto.html de Ariel |
+| Mauricio | Actualizó diagramas | CRUD con JOIN y subida a Wiki | No |
+| Ariel | Finalizó contacto y corrigió historias | Validar envío por SMTP | No |
+| Abigail | Validaciones y documentación | Validación HTML/CSS, Lighthouse, rutas e imágenes online | No |
 
 ---
 
-## Lunes 13 de octubre
+### Sábado 11 de octubre
+
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
-|------------|-----------------|----------------|---------------------------|
-| Abigail    | Corregí orden de etiquetas en formularios, validé y corregí HTML/CSS según W3C, eliminé comentarios innecesarios, corregí cierre de etiquetas en contacto, eliminé <center> obsoleta | Revisar integración final del proyecto y preparar cierre del sprint |  |
-| Marcela    |  |  |  |
-| Astrid     |  |  |  |
-| Irina      |  |  |  |
-| Ariel      |  |  |  |
-| Mauricio   |  |  |  |
+|------------|------------------|----------------|----------------------------|
+| Marcela | Consolidó BD y frontend | Ajustes en registro.html y correcciones en script SQL | No |
+| Irina | Validó login | Prueba de flujo completo | No |
+| Astrid | Pruebas visuales | Ajustes finales en botones y espaciado | No |
+| Mauricio | Revisión de menús | Pruebas de CRUD | No |
+| Ariel | Integración JS en contacto | Historias de usuario faltantes | No |
+| Abigail | Capturas y validaciones | Capturas de validaciones y Lighthouse | No |
+
+---
+
+### Domingo 12 de octubre
+
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|------------|------------------|----------------|----------------------------|
+| Marcela | Validación final de relaciones | Exportación del script completo | No |
+| Irina | Prueba final de login | — | No, ya completó sus tareas |
+| Astrid | Correcciones de estilo y favicon | — | No, ya completó sus tareas |
+| Mauricio | Ajustes finales en CRUD | Subida de diagramas con explicación | No |
+| Ariel | Ajustes finales en contacto | Envío correcto por SMTP | No |
+| Abigail | Correcciones finales | Comienzo del informe final / README | No |
+
+---
+
+### Lunes 13 de octubre
+
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
+|------------|------------------|----------------|----------------------------|
+| Marcela | Revisión final de quienes_somos.html y registro.html | — | No, ya completó sus tareas |
+| Irina | Validación final de login y registro | — | No, ya completó sus tareas |
+| Astrid | Pruebas finales de estilo y confirmación de hosting | — | No, ya completó sus tareas |
+| Mauricio | Verificación final y subida de diagramas | — | No, ya completó sus tareas |
+| Ariel | Verificación final de contacto.html y corrección de historias | — | No, ya completó sus tareas |
+| Abigail | Finalización del README y revisión final | Merge final a rama main y cierre del sprint | No |
+
 ---
 
 # **Sprint Review**
