@@ -27,7 +27,7 @@ Se incluirán:
 
 **Aplicación al proyecto**: Cada vez que se definan nuevas funcionalidades o se actualicen requerimientos, se documentará siguiendo esta estructura, garantizando que todo el equipo use el mismo formato.
 
-# [Ver Documento IEEE830 - Aquamóvil](completar)
+# ● [Ver Documento IEEE 830 - Aquamóvil.pdf](https://github.com/user-attachments/files/22893777/Documento.IEEE.830.-.Aquamovil.pdf)
 
 ---
 
