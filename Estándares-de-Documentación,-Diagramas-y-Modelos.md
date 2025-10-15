@@ -31,16 +31,16 @@ Se incluirán:
 
 ---
 
-## 🗂️Diagrama de clases (UML)
+# 🧩 Diagrama de clases (UML)
 
-<img width="1016" height="668" alt="image" src="https://github.com/user-attachments/assets/8efae13e-90a7-437b-a526-b08e36fbb5b2" />
+El **diagrama de clases** representa la estructura lógica del sistema desde una perspectiva **orientada a objetos**.  
+Permite visualizar las **clases**, sus **atributos**, **métodos** y las **relaciones** entre ellas.
 
+---
 
-> El diagrama de clases representa la estructura lógica del sistema desde una perspectiva orientada a objetos. Define las clases, sus atributos, métodos y relaciones.
+## 📚 Clases involucradas
 
-### Clases involucradas
-
-#### Clase: `Usuario`
+### Clase: `Usuario`
 - **Atributos**:
   - `- id: int` → Identificador único del usuario (privado)
   - `- nombre: string` → Nombre del usuario
@@ -56,58 +56,116 @@ Se incluirán:
   - `+ cambiarRol()`
   - `+ eliminarUsuario()`
 
-#### Clase: `Rol`
+---
+
+### Clase: `Rol`
 - **Atributos**:
   - `- id: int` → Identificador único del rol
-  - `- nombre: string` → Nombre del rol (ej. administrador, cliente)
-
-### Relación entre clases
-
-- Un **rol** puede estar asignado a **muchos usuarios** → relación **1:N**
-- Se representa con una **línea recta** entre las clases, con multiplicidades: Usuario * ──────────────── 1 Rol
+  - `- nombre: string` → Nombre del rol (por ejemplo: administrador, cliente)
 
 ---
 
-##  🗂️Diagrama entidad-relación (ER)
+### Clase: `Servicio`
+- **Atributos**:
+  - `- idservicio: int` → Identificador único del servicio
+  - `- nombre: string` → Nombre del servicio
+  - `- descripcion: string` → Descripción breve del servicio
+  - `- precio: float` → Precio del servicio
 
-<img width="1246" height="290" alt="image" src="https://github.com/user-attachments/assets/b01b6798-a1b3-40f1-9dd4-1275606efdd5" />
+---
 
-> El diagrama ER representa las entidades del sistema y sus relaciones desde una perspectiva de base de datos. Es útil para visualizar cómo se estructuran los datos y cómo se vinculan.
+### Clase: `UsuarioxServicio`
+- **Atributos**:
+  - `- idusuarioxservicio: int` → Identificador único del registro
+  - `- id_usuario: int` → Clave foránea que referencia a `Usuario`
+  - `- id_servicio: int` → Clave foránea que referencia a `Servicio`
+  - `- fecha: datetime` → Fecha de contratación o asignación
+- **Rol**: esta clase **no representa una entidad del negocio**, sino una **clase asociativa** que implementa la relación **muchos a muchos (N:N)** entre `Usuario` y `Servicio`.
 
-### Entidades
+---
 
-#### Entidad: `Usuario`
+## 🔗 Relaciones entre clases
+
+- Un **Rol** puede estar asignado a **muchos Usuarios** → relación **1:N**
+- Un **Usuario** puede tener **muchos Servicios**, y un **Servicio** puede estar asociado a **muchos Usuarios** → relación **N:N**, implementada por `UsuarioxServicio`.
+
+**Visualmente:**
+
+
+# 🗃️ Diagrama Entidad-Relación (ER)
+
+El **diagrama entidad-relación (ER)** representa las entidades del sistema y las **relaciones** que existen entre ellas desde una perspectiva de **base de datos**.  
+Es una herramienta fundamental para el diseño conceptual de la base de datos.
+
+---
+
+## 🧱 Entidades principales
+
+### Entidad: `Usuario`
 - `id` (PK, INT)
 - `nombre` (VARCHAR)
 - `correo` (VARCHAR)
 - `contrasenia` (VARCHAR)
 - `id_rol` (FK, INT) → Referencia a `Rol.id`
 
-#### Entidad: `Rol`
+---
+
+### Entidad: `Rol`
 - `id` (PK, INT)
 - `nombre` (VARCHAR)
 
-### Relación
+---
 
-- **Nombre**: "tiene"
-- **Tipo**: 1:N (uno a muchos)
-- **Dirección**: Un rol puede estar asignado a varios usuarios
-
-### Simbología
-
-- Se utiliza una **línea recta** entre las entidades
-- En el extremo de `Rol`: `1`
-- En el extremo de `Usuario`: `N` o `∞`
-
-Ejemplo visual: Usuario ∞ ──────────────── 1 Rol
+### Entidad: `Servicio`
+- `idservicio` (PK, INT)
+- `nombre` (VARCHAR)
+- `descripcion` (VARCHAR)
+- `precio` (DECIMAL)
 
 ---
 
-## 🗂️Modelo Relacional
+### Entidad intermedia: `usuarioxservicio`
+- `idusuarioxservicio` (PK, INT)
+- `id_usuario` (FK, INT) → Referencia a `Usuario.id`
+- `id_servicio` (FK, INT) → Referencia a `Servicio.idservicio`
+- `fecha` (DATETIME)
 
-<img width="990" height="387" alt="image" src="https://github.com/user-attachments/assets/1e74262d-ebeb-4edd-b9d8-f89be5779f43" />
+---
 
-> El modelo relacional define cómo se implementan las entidades y relaciones en una base de datos relacional. Es la base para generar scripts SQL y estructurar tablas.
+## 🔗 Relaciones
+
+| Relación | Tipo | Descripción |
+|-----------|------|--------------|
+| **Usuario – Rol** | 1:N | Un rol puede estar asignado a varios usuarios. |
+| **Usuario – Servicio** | N:N | Relación muchos a muchos, implementada por `usuarioxservicio`. |
+
+---
+
+## 🔣 Simbología del ER
+
+- **1:N** → Línea con “pata de gallo” en el extremo N.  
+  Ejemplo: `Rol 1 ───────< Usuario`
+- **N:N** → Se descompone en dos relaciones **1:N** mediante una entidad intermedia.  
+  Ejemplo:  
+  `Usuario 1 ───────< usuarioxservicio >────── 1 Servicio`
+
+---
+
+## 💡 Objetivo
+
+El diagrama ER muestra cómo las entidades están **vinculadas** en la base de datos.  
+Permite visualizar claves primarias, claves foráneas y la **cardinalidad** de cada relación, sirviendo como paso previo a la construcción del modelo relacional.
+
+**Visualmente:**
+
+# 🧱 Modelo Relacional
+
+El **modelo relacional** describe cómo las entidades y relaciones del sistema se **implementan físicamente** en una base de datos relacional.  
+Es la base para generar los scripts SQL y definir las claves primarias, foráneas y tipos de datos.
+
+---
+
+## 🧩 Tablas del modelo
 
 ### Tabla: `Rol`
 
@@ -127,8 +185,27 @@ CREATE TABLE Usuario (
   FOREIGN KEY (id_rol) REFERENCES Rol(id)
 );
 
-Relación
-- id_rol en la tabla Usuario actúa como clave foránea que referencia a Rol.id
-- Esto establece una relación uno a muchos: varios usuarios pueden compartir el mismo rol
+### Tabla: `Servicio`
 
----
+CREATE TABLE Servicio (
+  idservicio INT PRIMARY KEY,
+  nombre VARCHAR(100),
+  descripcion VARCHAR(255),
+  precio DECIMAL(10,2)
+);
+
+### Tabla: `usuarioxservicio`
+
+CREATE TABLE usuarioxservicio (
+  idusuarioxservicio INT NOT NULL AUTO_INCREMENT,
+  id_usuario INT DEFAULT NULL,
+  id_servicio INT DEFAULT NULL,
+  fecha DATETIME DEFAULT NULL,
+  PRIMARY KEY (idusuarioxservicio),
+  KEY fk_usuario_idx (id_usuario),
+  KEY fk_servicio_idx (id_servicio),
+  CONSTRAINT fk_servicio FOREIGN KEY (id_servicio) REFERENCES servicio (idservicio),
+  CONSTRAINT fk_usuario FOREIGN KEY (id_usuario) REFERENCES usuario (id)
+);
+
+**Visualmente:**
