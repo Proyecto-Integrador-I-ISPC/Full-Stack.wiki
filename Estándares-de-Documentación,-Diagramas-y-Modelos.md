@@ -36,8 +36,6 @@ Se incluirán:
 El **diagrama de clases** representa la estructura lógica del sistema desde una perspectiva **orientada a objetos**.  
 Permite visualizar las **clases**, sus **atributos**, **métodos** y las **relaciones** entre ellas.
 
----
-
 ## 📚 Clases involucradas
 
 ### Clase: `Usuario`
@@ -56,14 +54,10 @@ Permite visualizar las **clases**, sus **atributos**, **métodos** y las **relac
   - `+ cambiarRol()`
   - `+ eliminarUsuario()`
 
----
-
 ### Clase: `Rol`
 - **Atributos**:
   - `- id: int` → Identificador único del rol
   - `- nombre: string` → Nombre del rol (por ejemplo: administrador, cliente)
-
----
 
 ### Clase: `Servicio`
 - **Atributos**:
@@ -71,8 +65,6 @@ Permite visualizar las **clases**, sus **atributos**, **métodos** y las **relac
   - `- nombre: string` → Nombre del servicio
   - `- descripcion: string` → Descripción breve del servicio
   - `- precio: float` → Precio del servicio
-
----
 
 ### Clase: `UsuarioxServicio`
 - **Atributos**:
@@ -82,22 +74,16 @@ Permite visualizar las **clases**, sus **atributos**, **métodos** y las **relac
   - `- fecha: datetime` → Fecha de contratación o asignación
 - **Rol**: esta clase **no representa una entidad del negocio**, sino una **clase asociativa** que implementa la relación **muchos a muchos (N:N)** entre `Usuario` y `Servicio`.
 
----
-
 ## 🔗 Relaciones entre clases
 
 - Un **Rol** puede estar asignado a **muchos Usuarios** → relación **1:N**
 - Un **Usuario** puede tener **muchos Servicios**, y un **Servicio** puede estar asociado a **muchos Usuarios** → relación **N:N**, implementada por `UsuarioxServicio`.
-
-**Visualmente:**
 
 
 # 🗃️ Diagrama Entidad-Relación (ER)
 
 El **diagrama entidad-relación (ER)** representa las entidades del sistema y las **relaciones** que existen entre ellas desde una perspectiva de **base de datos**.  
 Es una herramienta fundamental para el diseño conceptual de la base de datos.
-
----
 
 ## 🧱 Entidades principales
 
@@ -108,13 +94,9 @@ Es una herramienta fundamental para el diseño conceptual de la base de datos.
 - `contrasenia` (VARCHAR)
 - `id_rol` (FK, INT) → Referencia a `Rol.id`
 
----
-
 ### Entidad: `Rol`
 - `id` (PK, INT)
 - `nombre` (VARCHAR)
-
----
 
 ### Entidad: `Servicio`
 - `idservicio` (PK, INT)
@@ -122,15 +104,11 @@ Es una herramienta fundamental para el diseño conceptual de la base de datos.
 - `descripcion` (VARCHAR)
 - `precio` (DECIMAL)
 
----
-
 ### Entidad intermedia: `usuarioxservicio`
 - `idusuarioxservicio` (PK, INT)
 - `id_usuario` (FK, INT) → Referencia a `Usuario.id`
 - `id_servicio` (FK, INT) → Referencia a `Servicio.idservicio`
 - `fecha` (DATETIME)
-
----
 
 ## 🔗 Relaciones
 
@@ -138,8 +116,6 @@ Es una herramienta fundamental para el diseño conceptual de la base de datos.
 |-----------|------|--------------|
 | **Usuario – Rol** | 1:N | Un rol puede estar asignado a varios usuarios. |
 | **Usuario – Servicio** | N:N | Relación muchos a muchos, implementada por `usuarioxservicio`. |
-
----
 
 ## 🔣 Simbología del ER
 
@@ -149,21 +125,17 @@ Es una herramienta fundamental para el diseño conceptual de la base de datos.
   Ejemplo:  
   `Usuario 1 ───────< usuarioxservicio >────── 1 Servicio`
 
----
-
 ## 💡 Objetivo
 
 El diagrama ER muestra cómo las entidades están **vinculadas** en la base de datos.  
 Permite visualizar claves primarias, claves foráneas y la **cardinalidad** de cada relación, sirviendo como paso previo a la construcción del modelo relacional.
 
-**Visualmente:**
+---
 
 # 🧱 Modelo Relacional
 
 El **modelo relacional** describe cómo las entidades y relaciones del sistema se **implementan físicamente** en una base de datos relacional.  
 Es la base para generar los scripts SQL y definir las claves primarias, foráneas y tipos de datos.
-
----
 
 ## 🧩 Tablas del modelo
 
@@ -207,5 +179,3 @@ CREATE TABLE usuarioxservicio (
   CONSTRAINT fk_servicio FOREIGN KEY (id_servicio) REFERENCES servicio (idservicio),
   CONSTRAINT fk_usuario FOREIGN KEY (id_usuario) REFERENCES usuario (id)
 );
-
-**Visualmente:**
