@@ -4,7 +4,7 @@ Bienvenido a la documentación de **AquaMóvil**. Aquí encontrarás un índice 
 
 
 ##  ● [Link al Sitio Web](https://aquamovil-lavadero.netlify.app/)
-##  ● [Video del Sitio Web](https://drive.google.com/uc?id=17C4QfpN4MP6s8fzMujeyxQl2UhTI3dR6&export=download)
+##  ● [Video del Sitio Web](https://drive.google.com/file/d/17C4QfpN4MP6s8fzMujeyxQl2UhTI3dR6/view)
 
 
 ---
