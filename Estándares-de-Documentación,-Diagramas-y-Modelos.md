@@ -36,6 +36,8 @@ Se incluirán:
 El **diagrama de clases** representa la estructura lógica del sistema desde una perspectiva **orientada a objetos**.  
 Permite visualizar las **clases**, sus **atributos**, **métodos** y las **relaciones** entre ellas.
 
+<img width="732" height="681" alt="Diagrama de Clases  - AquaMóvil" src="https://github.com/user-attachments/assets/bd638ba8-b8c5-4d2d-aa46-98b758026b41" />
+
 ## 📚 Clases involucradas
 
 ### Clase: `Usuario`
@@ -81,6 +83,8 @@ Permite visualizar las **clases**, sus **atributos**, **métodos** y las **relac
 
 
 # 🗃️ Diagrama Entidad-Relación (ER)
+
+<img width="1245" height="681" alt="Diagrama Entidad-Relación - AquaMóvil" src="https://github.com/user-attachments/assets/1c461402-2726-40f6-8074-f3a2811f8ac6" />
 
 El **diagrama entidad-relación (ER)** representa las entidades del sistema y las **relaciones** que existen entre ellas desde una perspectiva de **base de datos**.  
 Es una herramienta fundamental para el diseño conceptual de la base de datos.
@@ -136,6 +140,8 @@ Permite visualizar claves primarias, claves foráneas y la **cardinalidad** de c
 
 El **modelo relacional** describe cómo las entidades y relaciones del sistema se **implementan físicamente** en una base de datos relacional.  
 Es la base para generar los scripts SQL y definir las claves primarias, foráneas y tipos de datos.
+
+<img width="911" height="737" alt="Modelo Relacional - AquaMóvil" src="https://github.com/user-attachments/assets/abdefd8e-4328-44bc-ace0-7c429d2b4ee3" />
 
 ## 🧩 Tablas del modelo
 
